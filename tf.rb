@@ -5,20 +5,20 @@
 class Tf < Formula
   desc "CLI tool for managing testnet wallets on Base Sepolia"
   homepage "https://github.com/souhailas/testnet-funder"
-  version "0.1.2"
+  version "0.1.3"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/souhailaS/testnet-funder/releases/download/v0.1.2/tf_darwin_amd64.tar.gz"
-      sha256 "d36bbec6505110b987e148f399d0e1299a53dd01bbed690403bdda0499b59509"
+      url "https://github.com/souhailaS/testnet-funder/releases/download/v0.1.3/tf_darwin_amd64.tar.gz"
+      sha256 "ce35cc7309244a6e694a1ea687f18d40b0850a1e3f046e92a4544323339c2763"
 
       define_method(:install) do
         bin.install "tf"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/souhailaS/testnet-funder/releases/download/v0.1.2/tf_darwin_arm64.tar.gz"
-      sha256 "0686b0b551220e481fd140adc630cff1b92b80b07e04b97c813d0f11cc84ba31"
+      url "https://github.com/souhailaS/testnet-funder/releases/download/v0.1.3/tf_darwin_arm64.tar.gz"
+      sha256 "0fba6eda8623ddd3141301b5ee77bc7455f917ea4623788e607f7ea699abdf52"
 
       define_method(:install) do
         bin.install "tf"
@@ -28,15 +28,15 @@ class Tf < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/souhailaS/testnet-funder/releases/download/v0.1.2/tf_linux_amd64.tar.gz"
-      sha256 "1402c5d0664b6bf4957f0ef7e43ef254147ada2499a7f6b93841fc35e012a4d3"
+      url "https://github.com/souhailaS/testnet-funder/releases/download/v0.1.3/tf_linux_amd64.tar.gz"
+      sha256 "c6f889a20f1f375ba0f47d97e7b4cce6f64586ef7a65ea0ee7825dc412aefdd0"
       define_method(:install) do
         bin.install "tf"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/souhailaS/testnet-funder/releases/download/v0.1.2/tf_linux_arm64.tar.gz"
-      sha256 "15578df9641bcb39719a01d0306e447c0a28c863676ee41a5bbc50d5c988ed66"
+      url "https://github.com/souhailaS/testnet-funder/releases/download/v0.1.3/tf_linux_arm64.tar.gz"
+      sha256 "da10dff5cdb0aff127c1ffb5b12d438f09bd85a8bb3c2e86bf820dad4dfbb7d1"
       define_method(:install) do
         bin.install "tf"
       end
